@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Menù Completo - Pizze, Dolci e Bevande</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 750px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background-color: #faf7f2;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #b22222;
+      border-bottom: 2px solid #b22222;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+    }
+    .sezione-menu {
+      background-color: #ffffff;
+      border: 1px solid #e0dcd3;
+      border-radius: 8px;
+      padding: 20px 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+    .sezione-menu h2 {
+      color: #2e7d32;
+      margin-top: 0;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 8px;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 15px;
+      border-bottom: 1px dashed #ddd;
+      padding-bottom: 10px;
+    }
+    li:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .riga-prodotto {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 1.05em;
+    }
+    .descrizione {
+      margin: 4px 0 0;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Il Nostro Menù</h1>
+
+  <!-- SEZIONE 1: PIZZE -->
+  <div id="pizze" class="sezione-menu">
+    <h2>Le Pizze</h2>
+    <ul>
+      <li>
+        <div class="riga-prodotto">
+          <span>Marinara</span>
+          <span>€ 5,50</span>
+        </div>
+        <p class="descrizione">Pomodoro San Marzano, aglio, origano, olio extravergine d'oliva.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Margherita</span>
+          <span>€ 6,50</span>
+        </div>
+        <p class="descrizione">Pomodoro San Marzano, fiordilatte, basilico fresco, olio EVO.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Diavola</span>
+          <span>€ 8,00</span>
+        </div>
+        <p class="descrizione">Pomodoro, fiordilatte, salame piccante, olive nere.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Bufalina</span>
+          <span>€ 9,50</span>
+        </div>
+        <p class="descrizione">Pomodoro, mozzarella di bufala campana DOP, basilico, olio EVO.</p>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SEZIONE 2: DOLCI -->
+  <div id="dolci" class="sezione-menu">
+    <h2>I Dolci</h2>
+    <ul>
+      <li>
+        <div class="riga-prodotto">
+          <span>Tiramisù della Casa</span>
+          <span>€ 5,00</span>
+        </div>
+        <p class="descrizione">Savoiardi, crema al mascarpone, caffè espresso, cacao amaro.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Panna Cotta</span>
+          <span>€ 4,50</span>
+        </div>
+        <p class="descrizione">A scelta con salsa ai frutti di bosco, caramello o cioccolato.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Cheesecake al Pistacchio</span>
+          <span>€ 5,50</span>
+        </div>
+        <p class="descrizione">Base croccante di biscotto, crema al formaggio e granella di pistacchio.</p>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SEZIONE 3: BEVANDE -->
+  <div id="bevande" class="sezione-menu">
+    <h2>Le Bevande</h2>
+    <ul>
+      <li>
+        <div class="riga-prodotto">
+          <span>Acqua Naturale / Frizzante (0,75 L)</span>
+          <span>€ 2,50</span>
+        </div>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Bibite in lattina (33 cl)</span>
+          <span>€ 3,00</span>
+        </div>
+        <p class="descrizione">Coca-Cola, Fanta, Sprite, Tè al limone o alla pesca.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Birra Artigianale Bionda (0,33 L)</span>
+          <span>€ 5,00</span>
+        </div>
+        <p class="descrizione">Non filtrata, bassa fermentazione, note fresche e luppolate.</p>
+      </li>
+      <li>
+        <div class="riga-prodotto">
+          <span>Caffè Espresso</span>
+          <span>€ 1,50</span>
+        </div>
+        <p class="descrizione">Classico, decaffeinato o macchiato.</p>
+      </li>
+    </ul>
+  </div>
+
+</body>
+</html>
